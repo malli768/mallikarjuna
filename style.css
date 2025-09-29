@@ -1,0 +1,31 @@
+.container{
+    width: 600px;
+    height: 200px;
+    display: flex;
+    gap: 10px;
+    
+    
+}
+.item1{
+    width: 600px;
+    height: 200px;
+    border: 5px solid black;
+    font-size: smaller;
+}
+
+.item2{
+    width: 600px;
+    height: 200px;
+    border: 5px solid black;
+    font-size: smaller;
+}
+.item3{
+    width: 600px;
+    height: 200px;
+    border: 5px solid black;
+    font-size: smaller;
+}
+
+.pic{
+    background-image: url(https://media.istockphoto.com/id/517188688/photo/mountain-landscape.jpg?s=612x612&w=0&k=20&c=A63koPKaCyIwQWOTFBRWXj_PwCrR4cEoOw2S9Q7yVl8=)
+}
